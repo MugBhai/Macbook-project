@@ -1,0 +1,20 @@
+MacBook baseline test summary
+
+Pose log: /home/user/glace-3d/eval/macbook_A_real_v1_pose.txt
+Test log: /home/user/glace-3d/eval/macbook_A_real_v1_test.txt
+
+Worst by translation:
+- IMG20260410162833.jpg: 18.2 cm, 2.40 deg, 624 inliers
+- IMG20260410163816.jpg: 15.5 cm, 1.29 deg, 667 inliers
+- IMG20260410162901.jpg: 9.1 cm, 1.11 deg, 1432 inliers
+- IMG20260410163651.jpg: 8.7 cm, 2.68 deg, 622 inliers
+- IMG20260410163838.jpg: 4.4 cm, 2.05 deg, 699 inliers
+- IMG20260410164129.jpg: 4.1 cm, 1.85 deg, 498 inliers
+
+Worst by combined rank (trans + 5 * rot):
+- IMG20260410162833.jpg: 18.2 cm, 2.40 deg, score 30.17
+- IMG20260410164420.jpg: 2.0 cm, 5.06 deg, score 27.28
+- IMG20260410163651.jpg: 8.7 cm, 2.68 deg, score 22.04
+- IMG20260410163816.jpg: 15.5 cm, 1.29 deg, score 22.02
+- IMG20260410164329.jpg: 3.2 cm, 3.56 deg, score 21.05
+- IMG20260410162809.jpg: 3.4 cm, 3.51 deg, score 20.94

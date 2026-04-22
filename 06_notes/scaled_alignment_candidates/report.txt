@@ -1,0 +1,44 @@
+Current scale s_sfm_cad: 0.06250000
+Current scale s_cad_sfm: 16.00000000
+CAD dims (cm): [30.3645, 29.1565, 20.4778]
+
+[lum140_z[-1.5,2]]
+mask points: 10459
+unscaled local dims: [24.51, 19.1968, 4.3678]
+estimated s_cad_sfm_xy: 1.37884298
+estimated s_sfm_cad_xy: 0.72524574
+candidate file: /home/user/Documents/macbook_project/06_notes/scaled_alignment_candidates/T_sfm_cad_lum140_z[-1.5,2].txt
+candidate dims in CAD frame: [33.7954, 26.4693, 6.0225]
+candidate median in CAD frame: [0.2273, 3.7411, 9.443]
+candidate XY rel error: [0.113, 0.0922]
+
+[lum150_z[-1.5,2]]
+mask points: 11423
+unscaled local dims: [24.487, 19.1783, 4.3572]
+estimated s_cad_sfm_xy: 1.38015558
+estimated s_sfm_cad_xy: 0.72455600
+candidate file: /home/user/Documents/macbook_project/06_notes/scaled_alignment_candidates/T_sfm_cad_lum150_z[-1.5,2].txt
+candidate dims in CAD frame: [33.7959, 26.469, 6.0136]
+candidate median in CAD frame: [0.2138, 3.7679, 9.4437]
+candidate XY rel error: [0.113, 0.0922]
+
+[lum170_z[-2,2]]
+mask points: 14368
+unscaled local dims: [24.8216, 19.9289, 4.8875]
+estimated s_cad_sfm_xy: 1.34316803
+estimated s_sfm_cad_xy: 0.74450849
+candidate file: /home/user/Documents/macbook_project/06_notes/scaled_alignment_candidates/T_sfm_cad_lum170_z[-2,2].txt
+candidate dims in CAD frame: [33.3396, 26.7678, 6.5648]
+candidate median in CAD frame: [0.2112, 3.7897, 9.4426]
+candidate XY rel error: [0.098, 0.0819]
+
+[lum170_z[-1,1.5]]
+mask points: 10619
+unscaled local dims: [24.2415, 16.9841, 3.259]
+estimated s_cad_sfm_xy: 1.48463889
+estimated s_sfm_cad_xy: 0.67356446
+candidate file: /home/user/Documents/macbook_project/06_notes/scaled_alignment_candidates/T_sfm_cad_lum170_z[-1,1.5].txt
+candidate dims in CAD frame: [35.9898, 25.2153, 4.8384]
+candidate median in CAD frame: [0.3665, 3.8753, 9.4782]
+candidate XY rel error: [0.1853, 0.1352]
+

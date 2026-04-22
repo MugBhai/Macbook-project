@@ -1,0 +1,6 @@
+MacBook real dataset notes
+- CAD bbox min (cm): [-15.18280029296875, -10.75879955291748, -0.7455999851226807]
+- CAD bbox max (cm): [15.181699752807617, 18.3976993560791, 19.732200622558594]
+- bbox margin (cm): [10.0, 10.0, 10.0]
+- scene coords filtered to padded CAD bbox
+- depth converted from CAD centimeters to millimeters after filtering

@@ -1,0 +1,15 @@
+MacBook auto-triage summary
+===========================
+
+Total images: 168
+Keep candidates: 126
+Holdout candidates: 25
+Reject candidates: 17
+
+Important:
+- These are candidate labels only.
+- Move only sharp open-laptop images into 05_final_keep_open_v1.
+- Closed, underside, dark-room, hands/feet-heavy, and reflection-heavy images should not enter v1.
+
+Next manual step:
+Review 04_review_contact_sheets and copy approved open-laptop images into 05_final_keep_open_v1.

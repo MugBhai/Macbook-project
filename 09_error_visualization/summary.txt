@@ -1,0 +1,33 @@
+MacBook baseline error visualization summary
+
+Pose log : /home/user/glace-3d/eval/macbook_A_real_v1_pose.txt
+Test log : /home/user/glace-3d/eval/macbook_A_real_v1_test.txt
+
+Samples  : 20
+Median translation: 2.41 cm
+Median rotation   : 1.78 deg
+Mean translation  : 4.28 cm
+Mean rotation     : 1.95 deg
+
+Translation percentiles (cm):
+  p25=1.13, p50=2.41, p75=4.18, p90=9.78, p95=15.68
+Rotation percentiles (deg):
+  p25=1.00, p50=1.78, p75=2.80, p90=3.52, p95=3.64
+
+Worst 5 by translation:
+  - IMG20260410162833.jpg: 18.18 cm, 2.40 deg, inliers=624
+  - IMG20260410163816.jpg: 15.55 cm, 1.29 deg, inliers=667
+  - IMG20260410162901.jpg: 9.14 cm, 1.11 deg, inliers=1432
+  - IMG20260410163651.jpg: 8.65 cm, 2.68 deg, inliers=622
+  - IMG20260410163838.jpg: 4.38 cm, 2.05 deg, inliers=699
+
+Worst 5 by rotation:
+  - IMG20260410164420.jpg: 5.06 deg, 2.00 cm, inliers=338
+  - IMG20260410164329.jpg: 3.56 deg, 3.24 cm, inliers=405
+  - IMG20260410162809.jpg: 3.51 deg, 3.37 cm, inliers=710
+  - IMG20260410164443.jpg: 3.31 deg, 3.07 cm, inliers=705
+  - IMG20260410164108.jpg: 3.15 deg, 1.58 cm, inliers=387
+
+Raw test summary file:
+  1.8039828213603024 2.81908917427063 0.027967000007629396
+

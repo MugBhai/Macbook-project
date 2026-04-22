@@ -1,0 +1,20 @@
+MacBook Night Benchmark
+
+Total images attempted: 4
+Successfully registered: 4
+Failed to register: 0
+
+Registered-image error summary:
+  Median rotation error: 60.791 deg
+  Median translation error: 49.263 cm
+  Mean rotation error: 78.616 deg
+  Mean translation error: 61.431 cm
+
+Best translation case: IMG20260410165447.jpg (37.036 cm, 32.023 deg)
+Worst translation case: IMG20260410165458.jpg (110.162 cm, 160.860 deg)
+
+Per-image status:
+  [OK] IMG20260410165447.jpg: 37.036 cm, 32.023 deg
+  [OK] IMG20260410165443.jpg: 44.307 cm, 50.009 deg
+  [OK] IMG20260410165450.jpg: 54.219 cm, 71.572 deg
+  [OK] IMG20260410165458.jpg: 110.162 cm, 160.860 deg
